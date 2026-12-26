@@ -18,7 +18,7 @@ I'm a full-stack .NET developer based in Cairo, Egypt, with 2+ years of hands-on
 - 💼 Full-Stack .NET Developer at [Smart Galaxy Solutions](https://sgs-uae.com/), working on ERP and financial systems for the Sharjah Government (UAE)
 - 🏢 Designed and built a multi-tenant POS SaaS platform with a separate database schema for each tenant
 - ⚡ Tuned SQL Server databases with 5M+ records using stored procedures and indexing
-- 🎓 Master's researcher in deep learning for defensive cybersecurity, with one paper completed and a second under review
+- 🎓 Master's researcher in deep learning for defensive cybersecurity, with one [published paper](#publications) and a second under review
 
 ## What I work on
 
@@ -74,6 +74,15 @@ One platform that runs different kinds of shops, from clothing stores to superma
 | [**KAFO**](https://github.com/MuhamedElockly/Updated_KAFO) | Supermarket POS and inventory system with credit customers and live dashboards | ASP.NET Core MVC, EF Core, SignalR, SQL Server |
 | [**RideFix**](https://github.com/MuhamedElockly/RideFiX-Project) | Connects drivers with nearby technicians for roadside emergencies (ITI graduation project) | ASP.NET Core API, Angular, SignalR, Redis, Stripe |
 | [**E-Commerce Bookstore**](https://github.com/MuhamedElockly/E-Commerce_MVC_Web_Application) | Multi-role online bookstore with Stripe payments | ASP.NET Core MVC, EF Core, Identity, Stripe |
+
+## Publications
+
+**[Evaluation of Deep Learning Techniques for Intrusion Detection in Cybersecurity](https://smij.sciencesforce.com/journal/vol14/iss3/1/)**<br>
+Doaa El-Shahat, **Mohamed Mahmoud Abdelaziz**, Waseem Akram, Muhammad Jabir Khan<br>
+*Sustainable Machine Intelligence Journal*, vol. 14, no. 3, pp. 286–312, 2026 · [DOI: 10.63689/3005-3617.1091](https://doi.org/10.63689/3005-3617.1091)
+
+- Compares five deep learning models on the CIC-IoT-2023 dataset, using a sliding window of ten records to capture how attacks evolve over time
+- The LSTM model performed best, with 98.58% accuracy and a 98.00% F1 score
 
 ## Education
 
